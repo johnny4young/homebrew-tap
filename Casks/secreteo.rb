@@ -1,6 +1,6 @@
 cask "secreteo" do
-  version "1.3.0"
-  sha256 "9ae15c3ca848600eac1fe46d5dea79a005a8799ef71ce2e4eabc7a903fcbe938"
+  version "1.4.0"
+  sha256 "b9bb454cd537f6e87ec0f78e1704f68f7cc84659532cc1b67086e8355d15c25d"
 
   url "https://github.com/johnny4young/secreteo/releases/download/v#{version}/Secreteo-#{version}.dmg"
   name "Secreteo"
