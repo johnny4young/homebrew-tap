@@ -53,7 +53,7 @@ CLI also remains available as
 | Cask | Version | Description | Upstream |
 | --- | --- | --- | --- |
 | `gancho` | `0.12.0` | Privacy-first smart clipboard manager | <https://github.com/johnny4young/gancho> |
-| `lingua` | `2.4.0` | Multi-language code runner for your desktop | <https://linguacode.dev/> |
+| `lingua` | `2.5.0` | Multi-language code runner for your desktop | <https://linguacode.dev/> |
 | `portavoz` | `2.3.0` | Privacy-first meeting assistant — knows who said what, locally | <https://portavoz.app> |
 | `secreteo` | `1.4.0` | Local, private dictation from the menu bar | <https://github.com/johnny4young/secreteo> |
 | `vitrine` | `2.0.0` | Menu-bar app for polished terminal and code captures | <https://vitrineframe.app/> |
@@ -65,7 +65,7 @@ CLI also remains available as
 | Formula | Version | Description | Upstream |
 | --- | --- | --- | --- |
 | `gos` | `1.12.0` | Go Switch - install and switch Go versions in seconds | <https://github.com/johnny4young/gos> |
-| `lingua-cli` | `2.4.0` | Headless offline CLI for Lingua utilities, runners, and Run Capsules | <https://linguacode.dev/cli> |
+| `lingua-cli` | `2.5.0` | Headless offline CLI for Lingua utilities, runners, and Run Capsules | <https://linguacode.dev/cli> |
 <!-- END:formulae -->
 
 `gos` previously lived in the standalone `johnny4young/gos` tap. That tap is
