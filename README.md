@@ -56,7 +56,7 @@ CLI also remains available as
 | `lingua` | `2.6.0` | Multi-language code runner for your desktop | <https://linguacode.dev/> |
 | `portavoz` | `2.4.0` | Privacy-first meeting assistant — knows who said what, locally | <https://portavoz.app> |
 | `secreteo` | `1.4.0` | Local, private dictation from the menu bar | <https://github.com/johnny4young/secreteo> |
-| `vitrine` | `2.2.0` | Menu-bar app for polished terminal and code captures | <https://vitrineframe.app/> |
+| `vitrine` | `2.3.0` | Menu-bar app for polished terminal and code captures | <https://vitrineframe.app/> |
 <!-- END:casks -->
 
 ## Available formulae
