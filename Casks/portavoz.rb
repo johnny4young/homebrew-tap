@@ -1,6 +1,6 @@
 cask "portavoz" do
-  version "2.4.0"
-  sha256 "653d585940e8ac3381cccaa177904441834d1c475f377e907214ea834427c3ef"
+  version "2.5.0"
+  sha256 "e40900f53edbee46cc6643d9c19f0ec18c9c008c46755621283b99369123da17"
 
   url "https://github.com/johnny4young/portavoz/releases/download/v#{version}/Portavoz-#{version}.dmg"
   name "Portavoz"
