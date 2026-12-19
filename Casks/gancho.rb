@@ -1,6 +1,6 @@
 cask "gancho" do
-  version "0.13.0"
-  sha256 "70f90a3aab39f24e31ddf98f23797e0e4c4d071e521363910f141482d0646521"
+  version "0.14.0"
+  sha256 "eae39b9ca88b36356a38729e94a889d29231274f2c21e173c0e22ffdbcfa1ed0"
 
   url "https://github.com/johnny4young/gancho/releases/download/v#{version}/Gancho-#{version}.dmg"
   name "Gancho"
@@ -17,7 +17,7 @@ cask "gancho" do
   # Gancho keeps itself current in place via Sparkle (direct-download channel),
   # so Homebrew should not flag user-updated copies as outdated.
   auto_updates true
-  depends_on macos: :tahoe
+  depends_on macos: :sequoia
   depends_on arch: :arm64
 
   app "Gancho.app"
