@@ -1,6 +1,6 @@
 cask "vitrine" do
-  version "2.3.0"
-  sha256 "6b467935f3b58e4cb1dcbb8f42a1909f322bbcadea69bb38901dca1d960b3914"
+  version "2.4.0"
+  sha256 "5a60df42e32139dc3919dc8deae21aba6e942faead89fd30661611eebb7d3342"
 
   url "https://github.com/johnny4young/vitrine/releases/download/v#{version}/Vitrine-#{version}.dmg"
   name "Vitrine"
@@ -18,7 +18,7 @@ cask "vitrine" do
   # should not flag user-updated copies as outdated.
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: :sequoia
 
   app "Vitrine.app"
   # The `vitrine` command-line renderer ships embedded in the app bundle;
