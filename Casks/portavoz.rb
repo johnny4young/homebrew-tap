@@ -1,6 +1,6 @@
 cask "portavoz" do
-  version "2.5.0"
-  sha256 "e40900f53edbee46cc6643d9c19f0ec18c9c008c46755621283b99369123da17"
+  version "2.6.0"
+  sha256 "f9a07a3257f6a804d3e0936bec86d540ea01f64cba86a0f6d61c2b1873004795"
 
   url "https://github.com/johnny4young/portavoz/releases/download/v#{version}/Portavoz-#{version}.dmg"
   name "Portavoz"
@@ -17,7 +17,7 @@ cask "portavoz" do
   # Portavoz keeps itself current in place via Sparkle (direct-download
   # channel), so Homebrew should not flag user-updated copies as outdated.
   auto_updates true
-  depends_on macos: :tahoe
+  depends_on macos: :sequoia
 
   app "Portavoz.app"
   # The command-line tool and MCP server ship inside the app (D582).
