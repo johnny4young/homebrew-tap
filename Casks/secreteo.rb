@@ -1,6 +1,6 @@
 cask "secreteo" do
-  version "1.5.0"
-  sha256 "0d7c06c6441ec31d88593f050a94b8c9a288cde146d78116cf5d21cd258be49f"
+  version "1.6.0"
+  sha256 "50d940482863b242a0e4fc7dcfc11c987742c755704fc02fcd24c617fe75b05d"
 
   url "https://github.com/johnny4young/secreteo/releases/download/v#{version}/Secreteo-#{version}.dmg"
   name "Secreteo"
@@ -14,7 +14,7 @@ cask "secreteo" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: ">= :sequoia"
 
   app "Secreteo.app"
 
