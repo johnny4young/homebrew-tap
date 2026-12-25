@@ -1,9 +1,9 @@
 class Gos < Formula
   desc "Go Switch - install and switch Go versions in seconds"
   homepage "https://github.com/johnny4young/gos"
-  url "https://github.com/johnny4young/gos/archive/refs/tags/v1.13.0.tar.gz"
-  version "1.13.0"
-  sha256 "c108eb8e9aa8aace8e9d7d657d60c7adf691913d23727749dbd882608f4f8121"
+  url "https://github.com/johnny4young/gos/archive/refs/tags/v1.14.0.tar.gz"
+  version "1.14.0"
+  sha256 "dae0c9c8b3bec0cc0ed8ca41a1771dbff117de88d96b5132e823320b85812c36"
   license "MIT"
 
   def install
