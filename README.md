@@ -20,6 +20,7 @@ brew install --cask vitrine
 # Formulae (CLIs, macOS + Linux)
 brew install gos
 brew install lingua-cli
+brew install relevo
 ```
 <!-- END:install-tap -->
 
@@ -37,6 +38,7 @@ brew install --cask johnny4young/tap/vitrine
 # Formulae (CLIs, macOS + Linux)
 brew install johnny4young/tap/gos
 brew install johnny4young/tap/lingua-cli
+brew install johnny4young/tap/relevo
 ```
 <!-- END:install-notap -->
 
@@ -66,6 +68,7 @@ CLI also remains available as
 | --- | --- | --- | --- |
 | `gos` | `1.14.0` | Go Switch - install and switch Go versions in seconds | <https://github.com/johnny4young/gos> |
 | `lingua-cli` | `2.8.0` | Headless offline CLI for Lingua utilities, runners, and Run Capsules | <https://linguacode.dev/cli> |
+| `relevo` | `0.31.0` | Multi-account AI session manager and workspace panels for Herdr Desktop | <https://github.com/johnny4young/herdr-relevo> |
 <!-- END:formulae -->
 
 `gos` previously lived in the standalone `johnny4young/gos` tap. That tap is
