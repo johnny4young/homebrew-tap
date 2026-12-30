@@ -68,7 +68,7 @@ CLI also remains available as
 | --- | --- | --- | --- |
 | `gos` | `1.14.0` | Go Switch - install and switch Go versions in seconds | <https://github.com/johnny4young/gos> |
 | `lingua-cli` | `2.8.0` | Headless offline CLI for Lingua utilities, runners, and Run Capsules | <https://linguacode.dev/cli> |
-| `relevo` | `0.32.0` | Multi-account AI session manager and workspace panels for Herdr Desktop | <https://github.com/johnny4young/herdr-relevo> |
+| `relevo` | `0.33.0` | Multi-account AI session manager and workspace panels for Herdr Desktop | <https://github.com/johnny4young/herdr-relevo> |
 <!-- END:formulae -->
 
 `gos` previously lived in the standalone `johnny4young/gos` tap. That tap is
