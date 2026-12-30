@@ -1,8 +1,8 @@
 class Relevo < Formula
   desc "Multi-account AI session manager and workspace panels for Herdr Desktop"
   homepage "https://github.com/johnny4young/herdr-relevo"
-  url "https://github.com/johnny4young/herdr-relevo/releases/download/v0.31.0/herdr-relevo-0.31.0.tar.gz"
-  sha256 "dba4f511fe0a30e4bc434adebdb07f0f7f6e4c2dd9fa80f3d5f36bfdf07b9793"
+  url "https://github.com/johnny4young/herdr-relevo/releases/download/v0.32.0/herdr-relevo-0.32.0.tar.gz"
+  sha256 "75a8ef1050a7820e44ed0a6c4696ef987b564f065f9dfdfbb04a656c8093319d"
   license "Apache-2.0"
 
   depends_on "node"
